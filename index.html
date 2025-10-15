@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AURY Parrucchieri & Nails — Contatti</title>
+  <meta name="theme-color" content="#0b0b0b" />
+  <meta property="og:title" content="AURY Parrucchieri & Nails" />
+  <meta property="og:description" content="Via Roma, 106 — Bastia Umbra (PG). Prenota su WhatsApp o chiamaci." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root{
+      --bg:#0b0b0b; --card:#111; --text:#fff; --muted:#c9c9c9;
+      --btn:#181818; --btn-b:#2a2a2a; --accent:#e5e5e5;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; min-height:100svh; display:grid; place-items:center;
+      background: radial-gradient(1200px 700px at 15% 0%, #171717 0%, #0f0f0f 45%, var(--bg) 100%);
+      color:var(--text); font-family: system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+      padding:20px;
+    }
+    .card{
+      width:100%; max-width:560px; background:linear-gradient(180deg,#0f0f0f 0%, #0b0b0b 100%);
+      border:1px solid #222; border-radius:20px; padding:26px; box-shadow:0 20px 80px rgba(0,0,0,.35);
+    }
+    .brand{display:grid; gap:8px; text-align:center; margin-bottom:8px;}
+    .logo{width:100%; max-width:320px; margin:0 auto 6px; display:block;}
+    h1{margin:0; font-weight:700; letter-spacing:.12em; font-size:22px}
+    .addr{color:var(--muted); font-size:15px; letter-spacing:.02em}
+    .links{display:grid; gap:10px; margin-top:18px}
+    .grid{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+    .btn{
+      display:flex; gap:10px; align-items:center; justify-content:center;
+      text-decoration:none; color:var(--text); background:var(--btn);
+      border:1px solid var(--btn-b); padding:14px 16px; border-radius:12px;
+      transition:transform .06s ease, border-color .2s ease, background .2s ease;
+    }
+    .btn:hover{transform:translateY(-1px); border-color:#3a3a3a; background:#1c1c1c}
+    .note{margin-top:6px; color:#aaa; font-size:12px; text-align:center}
+    .footer{margin-top:18px; color:#a1a1a1; font-size:12px; text-align:center}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <section class="brand">
+      <img class="logo" src="logo-aury.png" alt="AURY Parrucchieri & Nails" />
+      <div class="addr">VIA ROMA, 106 — Bastia Umbra (PG)</div>
+    </section>
+    <nav class="links">
+      <a class="btn" href="https://wa.me/393508817839?text=Ciao%20AURY%2C%20vorrei%20prenotare" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a class="btn" href="tel:+393508817839">📞 Chiama</a>
+      <div class="grid">
+        <a class="btn" href="https://www.facebook.com/auryandrei.aury" target="_blank" rel="noopener">👤 Facebook</a>
+        <a class="btn" href="https://www.instagram.com/auryandrey" target="_blank" rel="noopener">📸 Instagram</a>
+      </div>
+      <div class="grid">
+        <a class="btn" href="https://maps.google.com/?q=Via%20Roma%20106%2C%20Bastia%20Umbra%20PG" target="_blank" rel="noopener">📍 Indicazioni</a>
+        <a class="btn" href="aury.vcf" download>💾 Salva Contatto</a>
+      </div>
+	  <nav class="links">
+  <!-- ...altri pulsanti... -->
+
+
+
+  <!-- Bottone singolo App Servizi -->
+  <a class="btn" href="https://qrpromo.it/48AK8" target="_blank" rel="noopener">
+    🛠️ App Servizi
+  </a>
+</nav>
+
+    </nav>
+    <div class="footer">© <span id="yr"></span> AURY Parrucchieri &amp; Nails</div>
+  </main>
+  <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
